@@ -1,0 +1,25 @@
+{
+  "name": "sequelize-app-food",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "nodemon --import=extensionless/register server.js",
+    "start": "node --import=extensionless/register server.js",
+    "prisma": "npx prisma db pull && npx prisma generate"
+  },
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@prisma/client": "^6.15.0",
+    "dotenv": "^17.2.1",
+    "express": "^5.1.0",
+    "extensionless": "^1.9.9",
+    "nodemon": "^3.1.10"
+  },
+  "description": "",
+  "devDependencies": {
+    "prisma": "^6.15.0"
+  }
+}
